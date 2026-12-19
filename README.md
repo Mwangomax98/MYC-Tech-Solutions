@@ -16,16 +16,6 @@ To look at the site on your own computer, open a terminal in this folder, run th
 python3 -m http.server 8000
 ```
 
-## Placeholders still to fill
-
-Search `index.html` for `[[` to find them all.
-
-| Placeholder | Where |
-|---|---|
-| `[[WHATSAPP NUMBER]]` | Four WhatsApp links: header, hero, closing band, footer. Use the full number with country code and no plus sign or spaces, for example `255712345678`. |
-| `[[CITY]]` | Footer, Contact column |
-| `[[ANSWER]]` | FAQ, five answers |
-
 ## Images
 
 Every image slot shows a tinted box with its file name until the file exists. Save each image as WebP with exactly the name below and it appears; nothing in the code needs to change.
@@ -92,7 +82,7 @@ After that, every push to `main` updates the live site within a minute or two.
 
 ## Before going live
 
-- [ ] No `[[` left in `index.html`
-- [ ] All nine images added
+- [ ] FAQ answers read and approved by Charles
+- [ ] The three remaining service card images added
 - [ ] Both contact routes tested on a real phone: WhatsApp opens a chat, the email link opens a draft
 - [ ] Page checked at phone, tablet and desktop widths
