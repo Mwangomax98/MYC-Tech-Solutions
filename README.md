@@ -24,7 +24,6 @@ Search `index.html` for `[[` to find them all.
 |---|---|
 | `[[WHATSAPP NUMBER]]` | Four WhatsApp links: header, hero, closing band, footer. Use the full number with country code and no plus sign or spaces, for example `255712345678`. |
 | `[[CITY]]` | Footer, Contact column |
-| `[[ERP NAME]]` | Selected work, first project (title and image description) |
 | `[[YEAR]]` | Selected work, both projects |
 | `[[ANSWER]]` | FAQ, five answers |
 
