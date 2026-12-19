@@ -221,6 +221,8 @@ a { color: var(--tanzanite); }
   text-decoration: none;
   white-space: nowrap;
 }
+/* The logo image. If it fails to load, its alt text shows in the headline font. */
+.wordmark img { width: auto; height: 36px; }
 
 .menu-button {
   display: none;
