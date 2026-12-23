@@ -819,3 +819,76 @@ h3 {
   .reveal-ready .project[data-reveal] .shot img { transform: scale(1.06); transition: transform 1200ms cubic-bezier(0.2, 0.7, 0.2, 1); }
   .reveal-ready .project[data-reveal].is-visible .shot img { transform: none; }
 }
+
+/* ---------- 15. Product page (hr-portal/) ---------- */
+.eyebrow {
+  margin-bottom: 14px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--tanzanite);
+}
+
+.features {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0 32px;
+  border-top: 1px solid var(--tanzanite);
+}
+.features li { padding-block: 22px; border-bottom: 1px solid var(--line); }
+.features p { margin-top: 6px; font-size: 0.9375rem; color: var(--slate); }
+
+@media (min-width: 600px) { .features { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .features { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* Payroll returns: words, then the screen, on a Tanzanite block */
+.spotlight {
+  padding: 32px 20px 0;
+  overflow: hidden;
+  border-radius: var(--r-stage);
+  background: var(--tanzanite);
+  color: var(--white);
+}
+.spotlight h2 { max-width: 12em; text-wrap: balance; font-size: 2.5rem; color: var(--white); }
+.spotlight__lead { max-width: 34em; margin-top: 16px; color: #E4E5F7; }
+.spotlight__list { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.spotlight__screen {
+  display: block;
+  width: 860px;
+  max-width: none;
+  height: auto;
+  margin-top: 32px;
+  border-radius: 14px 14px 0 0;
+  box-shadow: var(--shadow-deep);
+}
+
+@media (min-width: 768px) {
+  .spotlight { padding: 56px 48px 0; }
+  .spotlight h2 { font-size: 3.5rem; }
+}
+@media (min-width: 1100px) {
+  .spotlight { padding: 72px 72px 0; }
+  .spotlight h2 { font-size: 4rem; }
+  .spotlight__screen { width: 100%; margin-top: 48px; }
+}
+
+.steps--three .step h3 { font-size: 1.375rem; }
+@media (min-width: 900px) { .steps--three { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* Link from a project on the home page to its own page */
+.project__link { font-weight: 600; text-underline-offset: 0.25em; }
+
+/* ---------- 16. Text page (privacy/) ---------- */
+.prose { max-width: 44em; padding-top: 48px; padding-bottom: var(--section); }
+.prose h1 { font-size: 3.25rem; }
+.prose h2 { margin-top: 48px; margin-bottom: 12px; font-size: 1.75rem; }
+.prose p, .prose ul { color: var(--slate); }
+.prose p + p, .prose ul + p { margin-top: 14px; }
+.prose p + ul { margin-top: 10px; }
+.prose ul { padding-left: 1.2em; list-style: disc; }
+.prose li + li { margin-top: 6px; }
+.prose strong { font-weight: 600; color: var(--deep); }
+.prose h1 + p { margin-top: 16px; }
+@media (min-width: 768px) {
+  .prose { padding-top: 72px; }
+  .prose h1 { font-size: 4.75rem; }
+}
