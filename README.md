@@ -25,10 +25,11 @@ Every image slot shows a tinted box with its file name until the file exists. Sa
 | `assets/hero-laptop.webp` | 1600 x 1000 | Hero, inside the browser frame |
 | `assets/hero-phone.webp` | 600 x 1300 | Hero, inside the phone |
 | `assets/service-1.webp` | 1200 x 900 | The first "What we build" card |
-| `assets/work-erp.webp` | 2000 x 1125 | Selected work, first project |
-| `assets/work-hr.webp` | 2000 x 1125 | Selected work, second project |
+| `assets/work-hr.webp` | 2000 x 1125 | Selected work, first project (MYC HR Portal, full size) |
+| `assets/work-erp.webp` | 2000 x 1125 | Selected work, second project (MYC ERP, smaller) |
 
-- Use demo data only. No real staff names, client names or figures.
+- Use demo data only. No real staff names, client names, banks, mobile money brands or figures.
+- MYC HR Portal is the main product: it leads the hero, the first service card and Selected work.
 - Keep each file under about 80 KB so the whole page stays under 800 KB.
 - Images fill their box from the top left and are cropped if the shape differs, so keep the important part of a screenshot towards the top left.
 - The service cards put white text over the top of the image. A dark fade is applied automatically so the text stays readable.
@@ -55,6 +56,8 @@ In the "Selected work" section, copy one whole block from `<article class="proje
 2. the `alt` text, which describes the image for people who cannot see it
 3. the title in `<h3>`
 4. the year and the category in the two `<span>` tags
+
+The main product uses `<article class="project">` and shows at full size. For the others, use `<article class="project project--small">`.
 
 Do not name a client without their written permission.
 

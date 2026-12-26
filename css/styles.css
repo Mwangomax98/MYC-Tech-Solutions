@@ -665,6 +665,16 @@ h3 {
   .project__meta { margin-top: 24px; padding-bottom: 24px; }
   .project__meta h3 { font-size: 3.5rem; }
   .project__facts { font-size: 1rem; }
+
+  /* A smaller project: the picture on the left, its name beside it */
+  .project--small {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: 32px;
+    align-items: end;
+  }
+  .project--small .project__meta { flex-direction: column; align-items: flex-start; gap: 12px; margin-top: 0; }
+  .project--small .project__meta h3 { font-size: 2.5rem; }
 }
 
 /* ---------- 11. FAQ ---------- */
