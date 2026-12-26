@@ -104,7 +104,8 @@
     <!-- ============ What we build ============
          One <li class="card"> per service. "card--wide" and "card--narrow"
          set the size on desktop: keep them in pairs (wide + narrow per row).
-         Images: assets/service-1.webp to service-4.webp, about 1200 x 900. -->
+         The first card has a picture (assets/service-1.webp, about 1200 x 900);
+         the others have a drawn icon, so they need no image file. -->
     <section class="section" id="services" aria-labelledby="services-title">
       <div class="wrap">
         <h2 class="section__title" id="services-title" data-reveal>What we build</h2>
@@ -123,10 +124,14 @@
           </li>
 
           <li class="card card--narrow" data-reveal style="--i:1">
-            <div class="shot">
-              <span class="shot__name">assets/service-2.webp</span>
-              <img src="assets/service-2.webp" width="1200" height="900" loading="lazy" alt="" onerror="this.remove()">
-            </div>
+            <svg class="card__icon" viewBox="0 0 160 152" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path class="card__fill" d="M8 34a10 10 0 0 1 10-10h124a10 10 0 0 1 10 10v82a10 10 0 0 1-10 10H18a10 10 0 0 1-10-10z"/>
+              <path d="M8 46h144M20 35h.01M30 35h.01M40 35h.01"/>
+              <path d="M24 66h52M24 80h38"/>
+              <path class="card__accent" d="M24 102h30"/>
+              <path d="M92 62h44v44H92z"/>
+              <path d="m92 98 14-14 12 12 7-7 11 11"/>
+            </svg>
             <div>
               <h3>Websites</h3>
               <p>Fast, clear, and easy to use on a phone.</p>
@@ -135,10 +140,15 @@
           </li>
 
           <li class="card card--narrow" data-reveal>
-            <div class="shot">
-              <span class="shot__name">assets/service-3.webp</span>
-              <img src="assets/service-3.webp" width="1200" height="900" loading="lazy" alt="" onerror="this.remove()">
-            </div>
+            <svg class="card__icon" viewBox="0 0 160 152" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <rect class="card__fill" x="44" y="8" width="72" height="136" rx="14"/>
+              <path d="M70 20h20"/>
+              <rect x="56" y="34" width="20" height="20" rx="5"/>
+              <rect class="card__accent" x="84" y="34" width="20" height="20" rx="5"/>
+              <rect x="56" y="62" width="20" height="20" rx="5"/>
+              <rect x="84" y="62" width="20" height="20" rx="5"/>
+              <path d="M56 98h48M56 110h30M72 132h16"/>
+            </svg>
             <div>
               <h3>Mobile apps</h3>
               <p>Android and iOS, for customers or staff.</p>
@@ -147,10 +157,10 @@
           </li>
 
           <li class="card card--wide" data-reveal style="--i:1">
-            <div class="shot">
-              <span class="shot__name">assets/service-4.webp</span>
-              <img src="assets/service-4.webp" width="1200" height="900" loading="lazy" alt="" onerror="this.remove()">
-            </div>
+            <svg class="card__icon" viewBox="0 0 160 152" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path class="card__fill" d="M80 10c18 13 36 18 54 19v43c0 34-22 58-54 72-32-14-54-38-54-72V29c18-1 36-6 54-19z"/>
+              <path class="card__accent" d="m56 78 17 17 33-36"/>
+            </svg>
             <div>
               <h3>IT support and maintenance</h3>
               <p>Problems fixed before they stop your work.</p>

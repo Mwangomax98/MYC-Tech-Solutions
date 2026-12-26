@@ -24,7 +24,7 @@ Every image slot shows a tinted box with its file name until the file exists. Sa
 |---|---|---|
 | `assets/hero-laptop.webp` | 1600 x 1000 | Hero, inside the browser frame |
 | `assets/hero-phone.webp` | 600 x 1300 | Hero, inside the phone |
-| `assets/service-1.webp` to `service-4.webp` | 1200 x 900 | The four "What we build" cards |
+| `assets/service-1.webp` | 1200 x 900 | The first "What we build" card |
 | `assets/work-erp.webp` | 2000 x 1125 | Selected work, first project |
 | `assets/work-hr.webp` | 2000 x 1125 | Selected work, second project |
 
@@ -32,6 +32,7 @@ Every image slot shows a tinted box with its file name until the file exists. Sa
 - Keep each file under about 80 KB so the whole page stays under 800 KB.
 - Images fill their box from the top left and are cropped if the shape differs, so keep the important part of a screenshot towards the top left.
 - The service cards put white text over the top of the image. A dark fade is applied automatically so the text stays readable.
+- The other three service cards use an icon drawn in `index.html` (`<svg class="card__icon">`), so they need no image file. To use a screenshot on one instead, replace its `<svg>` with the `<div class="shot">` block from the first card and change the file name.
 
 ## Changing text
 
@@ -42,7 +43,7 @@ Open `index.html`. Each section starts with a comment such as `<!-- ============
 
 ## Adding a service card
 
-In the "What we build" section, copy one whole `<li class="card ...">` block and change its title, line, chip text and image name.
+In the "What we build" section, copy one whole `<li class="card ...">` block and change its title, line, chip text and picture or icon.
 
 On desktop the cards sit in rows of two: one `card--wide` and one `card--narrow`. Add cards in pairs, or the last row will have a gap.
 
@@ -83,6 +84,5 @@ After that, every push to `main` updates the live site within a minute or two.
 ## Before going live
 
 - [ ] FAQ answers read and approved by Charles
-- [ ] The three remaining service card images added
 - [ ] Both contact routes tested on a real phone: WhatsApp opens a chat, the email link opens a draft
 - [ ] Page checked at phone, tablet and desktop widths
