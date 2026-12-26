@@ -1,9 +1,11 @@
 # MYC Tech Solutions website
 
-The one-page site for `https://myctech.co.tz`. Plain HTML, CSS and JavaScript: no framework, no build step, no backend. Edit a file, push it, and the site updates.
+The site for `https://myctech.co.tz`. Plain HTML, CSS and JavaScript: no framework, no build step, no backend. Edit a file, push it, and the site updates.
 
 ```
-index.html          all the text and structure
+index.html          the home page
+hr-portal/          the MYC HR Portal page (adverts link here)
+privacy/            the privacy policy
 css/styles.css      colours, fonts and layout (colours are at the top)
 js/main.js          phone menu, scroll movement, footer year
 assets/             images, fonts, favicon, link-preview image
@@ -27,6 +29,9 @@ Every image slot shows a tinted box with its file name until the file exists. Sa
 | `assets/service-1.webp` | 1200 x 900 | The first "What we build" card |
 | `assets/work-hr.webp` | 2000 x 1125 | Selected work, first project (MYC HR Portal, full size) |
 | `assets/work-erp.webp` | 2000 x 1125 | Selected work, second project (MYC ERP, smaller) |
+| `assets/hr-dashboard.webp` | 1600 x 1000 | HR Portal page, inside the browser frame |
+| `assets/hr-phone.webp` | 600 x 1300 | HR Portal page, inside the phone |
+| `assets/hr-returns.webp` | about 1660 wide | HR Portal page, payroll returns |
 
 - Use demo data only. No real staff names, client names, banks, mobile money brands or figures.
 - MYC HR Portal is the main product: it leads the hero, the first service card and Selected work.
@@ -41,6 +46,14 @@ Open `index.html`. Each section starts with a comment such as `<!-- ============
 
 - The page title and the description shown in search results and link previews are near the top, in `<title>`, `<meta name="description">` and the `og:` lines.
 - The headline also appears in `assets/og-image.png`, the picture shown when the link is shared. If you change the headline, that picture needs remaking.
+
+## Adding a page for another product
+
+Copy the `hr-portal` folder, rename it, and change the words, images and the address in the `canonical` and `og:url` lines. Then link to it from the menu and footer. The header and footer are repeated in every page, so a change to one must be made in all of them.
+
+## Privacy policy
+
+`privacy/index.html` says the site sets no cookies and has no visitor tracking or forms. Before adding a Meta Pixel, Google Analytics, a contact form or a new service that handles personal information, update that page and its date.
 
 ## Adding a service card
 
